@@ -476,6 +476,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 > Art and literature services.
 
 - <img src="https://openlibrary.org/static/images/openlibrary-logo-tighter.svg" height="14"/> [MCP Open Library](https://github.com/8enSmith/mcp-open-library) - A Model Context Protocol (MCP) server for the Internet Archive's Open Library API that enables AI assistants to search for book and author information.
+- <img src="https://philo-lib.com/favicon-32x32.png" height="14"/> [Philo-Lib](https://github.com/wit-bcdv/philo-lib-mcp) - Remote primary-text philosophy archive (20 complete corpora, 967 works, 203,800+ passages in Greek, Latin, German, French, and English) with pinpoint critical-edition pagination and citation verification.
 
 <br />
 
